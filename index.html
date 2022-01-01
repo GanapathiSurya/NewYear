@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="./index.css">
+</head>
+<body>
+    
+    
+    <div class="confetti">
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <center>
+        
+            <div id="greeting">
+                <div class="greeting-text">
+                    <font size="7">Happy New Year </font> 
+                    <font size="7">&#128512;</font>
+                </div>
+                
+                <div id="div-wish-button">
+                    <button id="wish-button-greeting" onclick="displayGreeting()">&#129309;</button>
+                </div>
+                <div>
+                    <h1 id="name"></h1>
+                </div>
+                <div id="div-greeting-img">
+                    <img id="greeting-img"></img>
+                </div>
+            </div>
+        </center>
+    </div>
+</body>
+<script type="text/javascript" >
+    function displayGreeting()
+    {
+    var name = prompt("Enter your name");
+    var gimg = document.getElementById("greeting-img");
+    var no = Math.floor((Math.random() * 10) + 1);
+    var path = "greetings/mod"+no+".jpg";
+    gimg.src=path;
+    gimg.style.display="block";
+    var nameh1=document.getElementById("name");
+    console.log(typeof(name));
+    if(name.length != 0)
+    {
+        nameh1.innerText=name+"!";
+    }
+    else 
+    {
+        nameh1.style.display="none";
+    }
+    document.getElementById("wish-button-greeting").style.display="none";
+    console.log(no+" "+path);
+    }
+
+</script>
+</html>
