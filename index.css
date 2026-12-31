@@ -44,7 +44,7 @@ body
 #div-greeting-img img{
 
     height: 600px;
-    width: 600px;
+    width: 1600px;
     border:3px solid blue;
     border-radius: 5px;
     animation-name: greeting-rotate;
